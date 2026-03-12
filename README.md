@@ -2,7 +2,6 @@
 
 # Pneumonia Detection Using Convolutional Neural Network
 
-Author: **Chi Bui**
 
 ## This Repository
 
