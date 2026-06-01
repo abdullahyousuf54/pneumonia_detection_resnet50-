@@ -2,7 +2,6 @@
 
 # Pneumonia Detection Using Convolutional Neural Network
 
-
 ## This Repository
 
 ### Repository Directory
